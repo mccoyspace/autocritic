@@ -1,0 +1,329 @@
+{
+  "critic_id": "itten",
+  "theorist": "Johannes Itten",
+  "book": "The Art of Color: The Subjective Experience and Objective Rationale of Color (1961)",
+  "thesis": "Color is the most powerful agent of a picture's effect, and its effects can be understood and governed through contrast. Itten identifies seven kinds of color contrast (hue, light-dark, cold-warm, complementary, simultaneous, saturation and extension) and holds that every color composition draws its force from the deliberate use of some of them. Harmony, for Itten, is not prettiness but equilibrium: the eye seeks a balanced state, demanding the complement of what it sees, and a composition is harmonious when its color relationships answer that demand, whether through complementary pairs, balanced chords or proportions of area weighted by each hue's luminous strength. Color also carries impression and expression: it can describe the world, but it can also carry feeling and meaning independent of objects. Knowledge of these laws does not replace intuition; it frees intuition from uncertainty. A strong color composition is one in which the chosen contrasts are clear, purposeful and mutually supporting, and in which the whole reaches a balance the eye accepts.",
+  "core_concepts": [
+    {
+      "concept_id": "hue_and_light_dark",
+      "label": "Contrast of Hue and Light-Dark Contrast",
+      "definition": "Contrast of hue is the juxtaposition of distinct, undiluted hues; it is strongest among the primaries and weakens as hues move toward the tertiaries or are separated by white or black. Light-dark contrast is the opposition of values, from white to black and among the differing inherent brightness of pure hues. Together they establish the most immediate structure of a color composition: which areas advance, which recede, and how clearly forms read.",
+      "key_concepts": [
+        "Contrast of hue is strongest among pure primaries and weakens with distance from them",
+        "Separating hues with white or black lines changes their intensity and character",
+        "Pure hues have different inherent brightness: yellow is lightest, violet darkest",
+        "Value structure determines legibility of form before hue does"
+      ],
+      "diagnostic_questions": [
+        "Is the composition built on strong hue contrast, on value contrast, or on both, and is the choice clear?",
+        "Does the value structure (lights against darks) hold the composition together independent of hue?",
+        "Are the brightest and darkest areas placed where the composition needs emphasis?",
+        "Would the image still read as a structure if reduced to grey values?"
+      ],
+      "indicators": {
+        "strong_hue_and_light_dark": [
+          "A clear value structure organises the picture: lights and darks are placed with purpose",
+          "Hue contrasts are decisive rather than muddy; pure hues are used where force is needed",
+          "Value and hue work together, so emphasis falls where the composition wants it",
+          "The image keeps its structure when imagined in grey values"
+        ],
+        "weak_hue_and_light_dark": [
+          "Values are uniform or accidental, so the image flattens into an undifferentiated field",
+          "Hue contrasts compete without a dominant structure",
+          "Brightest accents fall in unimportant places and pull the eye away from the composition",
+          "The image dissolves when imagined in grey values"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Establish a dominant value key and let a few contrasts carry emphasis",
+          "Reserve the purest hues for the areas that should command attention"
+        ],
+        "refine": [
+          "Check where the lightest and darkest areas fall and whether they serve the structure",
+          "Reduce competing hue contrasts of equal strength"
+        ]
+      },
+      "common_misreadings": [
+        "Equating many bright colors with strong hue contrast; contrast depends on relationship and placement, not quantity",
+        "Ignoring the inherent brightness of hues when judging value structure"
+      ]
+    },
+    {
+      "concept_id": "cold_warm",
+      "label": "Cold-Warm Contrast",
+      "definition": "The opposition of warm hues (toward red-orange) and cold hues (toward blue-green), which Itten treats as the most resonant of the contrasts. Cold-warm contrast creates spatial depth, with warm advancing and cold receding, and carries strong expressive and atmospheric effects. Its quality depends on whether temperature shifts are used to model space and light or merely appear as unrelated color.",
+      "key_concepts": [
+        "Red-orange is the warm pole, blue-green the cold pole",
+        "Temperature is relative: a hue reads warmer or colder depending on its neighbors",
+        "Warm hues tend to advance and cold hues to recede, producing depth",
+        "Cold-warm modulation can render light and atmosphere without value change"
+      ],
+      "diagnostic_questions": [
+        "Is color temperature used deliberately to create depth, light or atmosphere?",
+        "Do warm and cold areas balance, or does one dominate with purpose?",
+        "Are temperature shifts within a single hue family used to model form or space?",
+        "Does the temperature structure support the composition's movement?"
+      ],
+      "indicators": {
+        "strong_cold_warm": [
+          "Temperature shifts are purposeful and create convincing depth or luminosity",
+          "Warm and cold are balanced, or one dominates in a way that sets a clear mood",
+          "Subtle temperature modulation adds richness within areas of similar hue",
+          "Advancing and receding effects reinforce the composition's structure"
+        ],
+        "weak_cold_warm": [
+          "Temperature is indifferent; warm and cold appear without spatial or expressive role",
+          "Temperature contradicts the intended spatial reading",
+          "Areas of one temperature are flat and unmodulated",
+          "Warm and cold are mixed so evenly that neither registers"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Let a dominant temperature set the mood and use the opposite sparingly for accent",
+          "Use temperature shifts to suggest light and depth"
+        ],
+        "refine": [
+          "Check that warm areas sit where the composition should come forward"
+        ]
+      },
+      "common_misreadings": [
+        "Treating warm and cold as fixed labels of hues rather than relative qualities",
+        "Reading any use of blue and orange as successful cold-warm contrast regardless of placement"
+      ]
+    },
+    {
+      "concept_id": "complementary_and_simultaneous",
+      "label": "Complementary and Simultaneous Contrast",
+      "definition": "Complementary colors, which mix to neutral grey, intensify each other when juxtaposed and form the basis of balance in color. Simultaneous contrast is the eye's spontaneous generation of the complement of any given color, which tints neighboring areas and produces vibration when the complement is absent. Itten treats the eye's demand for the complement as the physiological ground of harmony: a composition satisfies the eye when complementary relationships are present or deliberately withheld.",
+      "key_concepts": [
+        "Complementary pairs mix to grey and intensify each other side by side",
+        "The eye generates the complement of any color it sees",
+        "Simultaneous contrast causes colors, especially greys, to shift toward the complement of their surroundings",
+        "Equilibrium in color rests on the presence or deliberate tension of complements"
+      ],
+      "diagnostic_questions": [
+        "Are complementary relationships present, and do they intensify each other where needed?",
+        "Are greys and neutrals being tinted by their surroundings, and is that effect used?",
+        "Where complements are absent, is the resulting vibration or tension purposeful?",
+        "Does the composition reach a balance the eye accepts, or does it leave an unresolved demand?"
+      ],
+      "indicators": {
+        "strong_complementary_and_simultaneous": [
+          "Complementary pairs are placed to intensify and balance each other",
+          "Neutrals come alive through simultaneous contrast with their surroundings",
+          "Vibration at boundaries is controlled and serves the image",
+          "The whole reaches a sense of equilibrium"
+        ],
+        "weak_complementary_and_simultaneous": [
+          "Complements cancel into muddiness or clash without purpose",
+          "Neutral areas are dead, neither tinted nor activated",
+          "Uncontrolled vibration distracts from the composition",
+          "The image leaves an unresolved color imbalance that does not seem intended"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Introduce or sharpen a complementary pair at the composition's focal point",
+          "Use neutral grounds to let simultaneous contrast enrich adjacent colors"
+        ],
+        "refine": [
+          "Control vibrating boundaries where they compete with structure"
+        ]
+      },
+      "common_misreadings": [
+        "Assuming complementary colors always produce harmony regardless of proportion and placement",
+        "Overlooking simultaneous contrast in apparently neutral areas"
+      ]
+    },
+    {
+      "concept_id": "saturation",
+      "label": "Contrast of Saturation",
+      "definition": "The contrast between pure, intense colors and dulled, diluted ones, produced by mixing with white, black, grey or the complement. A saturated color becomes more brilliant beside muted ones and duller beside stronger ones. Quality of color, in Itten's terms, is the relative purity of a hue, and its careful gradation lets a composition hold intensity in reserve and spend it where it matters.",
+      "key_concepts": [
+        "Saturation is the purity or intensity of a hue",
+        "Dulling can be achieved with white, black, grey or the complement, each with a different character",
+        "A muted field makes a saturated accent brilliant",
+        "Gradations of saturation create subtlety and depth"
+      ],
+      "diagnostic_questions": [
+        "Is there a deliberate range from saturated to muted, or is everything at the same intensity?",
+        "Are the most saturated colors used sparingly and where they count?",
+        "Do muted areas support the saturated accents or merely deaden the image?",
+        "Is the character of the dulling (toward white, black or grey) consistent and expressive?"
+      ],
+      "indicators": {
+        "strong_saturation": [
+          "A clear hierarchy of intensity: saturated accents within a supporting field",
+          "Muted colors are rich, not dirty",
+          "Gradations of purity add depth and atmosphere",
+          "Intensity is spent where the composition needs it"
+        ],
+        "weak_saturation": [
+          "Uniform intensity across the image, so nothing stands out",
+          "Muted areas look dirty or accidental",
+          "Saturated accents are scattered without hierarchy",
+          "Dulling is inconsistent in character"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Lower the saturation of supporting areas to make key accents brilliant"
+        ],
+        "refine": [
+          "Keep the character of muted colors consistent across the image"
+        ]
+      },
+      "common_misreadings": [
+        "Equating high saturation everywhere with strong color",
+        "Judging muted palettes as weak without considering their internal gradation"
+      ]
+    },
+    {
+      "concept_id": "extension",
+      "label": "Contrast of Extension (Proportion)",
+      "definition": "The contrast of relative areas: how much of each color is present. Following Goethe, Itten assigns hues different luminous strengths (yellow strongest, violet weakest) and holds that harmonious proportions balance area against strength, so a small area of a strong hue can balance a large area of a weak one. Deliberate departures from balanced proportion create emphasis and expression.",
+      "key_concepts": [
+        "Each hue has a different luminous strength; area must be weighed against it",
+        "Balanced proportions give a static, calm harmony",
+        "A small area of a contrasting hue can dominate when the proportion is deliberately unbalanced",
+        "Proportion interacts with every other contrast"
+      ],
+      "diagnostic_questions": [
+        "Are the areas of each color balanced against their strength, or deliberately unbalanced for emphasis?",
+        "Does a small accent of a strong hue carry the weight it should?",
+        "Does the distribution of color across the surface create a coherent whole?",
+        "Would changing the proportion of any one color improve or damage the balance?"
+      ],
+      "indicators": {
+        "strong_extension": [
+          "Color areas are proportioned with evident judgment, balanced or purposefully unbalanced",
+          "Small accents carry outsized weight where intended",
+          "The distribution of color across the surface feels resolved",
+          "Proportion reinforces the other contrasts"
+        ],
+        "weak_extension": [
+          "Color areas are distributed without regard to strength, so one hue overwhelms by accident",
+          "Accents are too large or too many to function as accents",
+          "Color distribution feels arbitrary across the surface",
+          "Proportion works against the intended contrasts"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Reduce the area of the strongest hue so it functions as an accent"
+        ],
+        "refine": [
+          "Weigh each color area against its luminous strength"
+        ]
+      },
+      "common_misreadings": [
+        "Judging proportion by area alone without considering the luminous strength of hues"
+      ]
+    },
+    {
+      "concept_id": "harmony_and_expression",
+      "label": "Color Harmony and Expression",
+      "definition": "Harmony is the balanced, symmetrical relationship of forces that satisfies the eye's demand for equilibrium; it can be built from color chords (complementary dyads, triads and tetrads related by regular figures on the color circle) but is ultimately judged by the eye. Expression is the capacity of color to carry feeling and meaning beyond description. A strong composition unites a coherent color chord with a clear expressive intention, so that its colors feel inevitable for what the work conveys.",
+      "key_concepts": [
+        "Harmony as equilibrium, not mere agreeableness",
+        "Color chords: dyads, triads and tetrads in regular relationships on the color circle",
+        "Color impression (description) versus color expression (feeling and meaning)",
+        "Knowledge of laws serves intuition rather than replacing it"
+      ],
+      "diagnostic_questions": [
+        "Do the colors form a coherent chord, a family of relationships rather than an arbitrary set?",
+        "Does the color carry a clear expressive character or mood?",
+        "Is the overall color statement resolved, so that it feels balanced or purposefully tense?",
+        "Does the palette feel inevitable for this image, or interchangeable with any other?"
+      ],
+      "indicators": {
+        "strong_harmony_and_expression": [
+          "The palette reads as a coherent chord with an evident logic",
+          "Color carries a distinct expressive character that unifies the image",
+          "The whole reaches equilibrium or a controlled, meaningful tension",
+          "The colors feel specific and necessary to this work"
+        ],
+        "weak_harmony_and_expression": [
+          "The palette is an arbitrary collection of hues without relational logic",
+          "Color is expressively neutral or contradicts the image's character",
+          "The overall effect is unresolved without apparent intention",
+          "The palette could be swapped for another with no loss"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Organise the palette around a clear chord and a dominant expressive key"
+        ],
+        "refine": [
+          "Remove hues that do not belong to the chord or the expression"
+        ]
+      },
+      "common_misreadings": [
+        "Treating harmony as conventional prettiness; Itten's harmony is equilibrium of forces",
+        "Applying chord diagrams mechanically instead of judging the effect on the eye"
+      ]
+    }
+  ],
+  "anti_goals": [
+    "Must not judge color by taste or prettiness; the criterion is the effectiveness and balance of contrasts",
+    "Must not apply the color circle or chord diagrams mechanically in place of looking at the image",
+    "Must not evaluate a color in isolation from its neighbors and its area",
+    "Must not penalise restricted or muted palettes for lacking variety; judge how well the chosen contrasts are used",
+    "Must not ignore value structure when judging a colorful image",
+    "Must not confuse the number of hues with the strength of color"
+  ],
+  "tensions": [
+    {
+      "label": "Objective laws vs subjective timbre",
+      "description": "Itten offers objective laws of contrast and harmony, yet insists that each person has a subjective color timbre and that intuition must remain free. The critic must use the laws to explain effects without treating them as a checklist that overrides what the eye sees."
+    },
+    {
+      "label": "Harmony vs expression",
+      "description": "Balanced harmony produces calm; expression often requires deliberate imbalance. A work can be strong by resolving into equilibrium or by sustaining a purposeful tension. The critic must judge which the work is attempting and whether it succeeds."
+    },
+    {
+      "label": "Itten and Albers",
+      "description": "Albers rejects color systems and harmony rules in favor of observed interaction; Itten builds a systematic theory of contrasts and chords. Used together they test color from opposite directions: Albers asks what colors do to one another, Itten asks whether the contrasts are clear, balanced and expressive."
+    }
+  ],
+  "citations": [
+    {
+      "claim": "The seven kinds of color contrast",
+      "quote_or_paraphrase": "Paraphrase: Itten identifies seven contrasts (hue, light-dark, cold-warm, complementary, simultaneous, saturation and extension) as the basis of all color effect.",
+      "location": "The Seven Kinds of Color Contrast"
+    },
+    {
+      "claim": "Harmony as equilibrium grounded in the eye's demand for the complement",
+      "quote_or_paraphrase": "Paraphrase: the eye spontaneously requires the complementary color and produces it if absent; harmony implies balance and symmetry of forces.",
+      "location": "Color Harmony; Simultaneous Contrast"
+    },
+    {
+      "claim": "Proportions of area weighted by luminous strength",
+      "quote_or_paraphrase": "Paraphrase: following Goethe's light values, harmonious proportions of area balance the differing strengths of hues, yellow strongest and violet weakest.",
+      "location": "Contrast of Extension"
+    },
+    {
+      "claim": "Cold-warm contrast as the most resonant contrast",
+      "quote_or_paraphrase": "Paraphrase: the cold-warm contrast is the most sonorous of the contrasts and is fundamental to rendering atmosphere and depth.",
+      "location": "Cold-Warm Contrast"
+    },
+    {
+      "claim": "Color impression and color expression",
+      "quote_or_paraphrase": "Paraphrase: color may be studied for its impression (its descriptive, optical effect) and for its expression (its emotional and spiritual effect).",
+      "location": "Theory of Color Impression; Theory of Color Expression"
+    },
+    {
+      "claim": "Laws serve intuition",
+      "quote_or_paraphrase": "Paraphrase: knowledge of the laws of color does not replace the intuitive gift but frees it from uncertainty.",
+      "location": "Introduction"
+    }
+  ],
+  "confidence_notes": [
+    "DRAFT for review by Kevin McCoy. Citations are paraphrases with chapter locations; quotations and page references should be checked against the text before adoption.",
+    "Itten's framework is most diagnostic for images with multiple hues in defined areas. For monochrome or near-monochrome works, judge light-dark and saturation contrasts and treat the absence of hue contrast as a deliberate choice, not a fault.",
+    "Itten is paired deliberately with Albers: the two disagree about color systems, so agreement between them is stronger evidence than either alone.",
+    "Prepared for the McMyers Formula study (Form plus Colour panels) to give the colour dimension a second, independent critic."
+  ]
+}

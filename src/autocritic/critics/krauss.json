@@ -1,0 +1,227 @@
+{
+ "critic_id": "krauss",
+ "theorist": "Rosalind Krauss, with Clement Greenberg",
+ "book": "Grids (October, 1979), with Greenberg's The Crisis of the Easel Picture (1948)",
+ "thesis": "Modern art found a second order of pictorial structure that does not depend on a focal point, a hierarchy of parts or a view into depth. The grid, as Krauss describes it, is flat, geometric and ordered; it declares the autonomy of the picture as a surface and turns its back on nature and narrative. Greenberg's all-over picture, from Mondrian to Pollock and Tobey, spreads its incident evenly from edge to edge, so that every part of the surface carries equal weight and the work reads as a single field rather than a stage with a protagonist. Such pictures are not weaker versions of the composed easel picture; they are judged by different standards: the force and clarity of their system, the life of the whole field, the variety the system generates within its order, the integrity of the surface, and a coherent relation to the edge, either as a fragment of an infinite extension or as a structure turned in on itself. Their characteristic failure is not the lack of a focus but monotony: a field that is merely decorative, a repetition that generates no incident.",
+ "core_concepts": [
+  {
+   "concept_id": "all_over_field",
+   "label": "The All-Over Field",
+   "definition": "A picture whose incident is distributed across the whole surface with roughly equal emphasis, without a single dominant focal point or a hierarchy of major and minor parts. Greenberg describes it as polyphonic and decentralised, knit together from edge to edge. A strong field holds together as one living whole; the eye travels across it without settling, and every region contributes. A weak field is inert, patchy, or simply crowded.",
+   "key_concepts": [
+    "Equal emphasis across the surface is a structure, not an absence of structure",
+    "The whole field, not a protagonist within it, is the unit of the picture",
+    "A strong field has pulse: the eye keeps moving and every region contributes",
+    "Crowding is not the same as an all-over field"
+   ],
+   "diagnostic_questions": [
+    "Does the incident spread across the whole surface as one coherent field?",
+    "Does every region of the picture contribute, or do some regions go dead?",
+    "Does the field have pulse and movement, or is it inert?",
+    "If the work does have a focal point, is the rest of the field still alive?"
+   ],
+   "indicators": {
+    "strong_field": [
+     "The surface reads as a single, living field from edge to edge",
+     "Regions differ in incident yet carry comparable weight",
+     "The eye travels continuously without being trapped or bored"
+    ],
+    "weak_field": [
+     "Some regions are dead or merely filled",
+     "The field is crowded without cohesion",
+     "The surface reads as an accumulation of parts rather than one field"
+    ]
+   },
+   "feedback_directions": {
+    "strengthen": ["Let incident reach every region of the field"],
+    "refine": ["Remove patches where the field goes dead or merely fills space"]
+   },
+   "common_misreadings": [
+    "Treating the absence of a focal point as a compositional failure",
+    "Treating density or busyness as a strong all-over field"
+   ]
+  },
+  {
+   "concept_id": "grid_and_system",
+   "label": "Grid and System",
+   "definition": "The ordering structure that generates the picture: a grid, a lattice, a repeated unit, a rule of placement or flow. Krauss reads the grid as the emblem of modern art's autonomy: flat, ordered, anti-natural. A strong system is legible and forceful, so that the order itself carries meaning; a weak one is arbitrary, muddled or illegible.",
+   "key_concepts": [
+    "The grid declares the flatness and autonomy of the picture",
+    "Order can be the content of a work, not just its scaffolding",
+    "A system is strong when it is legible and consistently carried through",
+    "Systems include flows, lattices and rules of placement, not only right-angled grids"
+   ],
+   "diagnostic_questions": [
+    "Is there a legible ordering system, and is it carried through with conviction?",
+    "Does the order itself carry force and meaning?",
+    "Is the system clear, or muddled by elements that obey no rule?"
+   ],
+   "indicators": {
+    "strong_system": [
+     "The underlying order is legible at a glance",
+     "The system is carried through consistently across the surface",
+     "The order has visual force of its own"
+    ],
+    "weak_system": [
+     "The ordering logic is unclear or inconsistently applied",
+     "Elements appear arbitrary relative to the system",
+     "The order is too weak to hold the picture"
+    ]
+   },
+   "feedback_directions": {
+    "strengthen": ["Make the ordering logic more legible and consistent"],
+    "refine": ["Remove elements that break the system without purpose"]
+   },
+   "common_misreadings": [
+    "Assuming only right-angled grids count as systems",
+    "Rewarding rigid regularity for its own sake"
+   ]
+  },
+  {
+   "concept_id": "variation_within_order",
+   "label": "Variation within Order",
+   "definition": "The incident the system generates: changes of density, scale, rhythm, direction and interval that keep an ordered field from becoming monotonous. Greenberg's warning about all-over painting is the danger of decoration, of wallpaper; the great all-over works avoid it through constant, purposeful variation within the order. A strong work is ordered and eventful at once; a weak one is either monotonous or chaotic.",
+   "key_concepts": [
+    "Monotony, not the lack of a focus, is the characteristic failure of the all-over picture",
+    "Variation must arise within the order, not against it",
+    "Local events, density shifts and changes of rhythm give the field life",
+    "Chaos is the opposite failure: variation that the order cannot hold"
+   ],
+   "diagnostic_questions": [
+    "Does the system generate enough incident to avoid monotony?",
+    "Do density, scale or rhythm vary in purposeful ways across the field?",
+    "Is the variation held by the order, or does it tip into chaos?",
+    "Does the work escape the condition of decorative pattern?"
+   ],
+   "indicators": {
+    "strong_variation": [
+     "The field is eventful: shifts of density, rhythm or scale reward looking",
+     "Variation reads as generated by the system",
+     "The work avoids both monotony and chaos"
+    ],
+    "weak_variation": [
+     "The field is monotonous, reading as wallpaper or pattern",
+     "Variation is random and unheld by any order",
+     "Close looking reveals nothing the first glance did not"
+    ]
+   },
+   "feedback_directions": {
+    "strengthen": ["Introduce purposeful shifts of density or rhythm within the system"],
+    "refine": ["Remove variation that the order cannot hold"]
+   },
+   "common_misreadings": [
+    "Mistaking busyness for variation",
+    "Mistaking uniformity for order"
+   ]
+  },
+  {
+   "concept_id": "flatness_and_surface",
+   "label": "Flatness and Surface Integrity",
+   "definition": "The picture's commitment to its own surface. Krauss's grid and Greenberg's all-over picture both affirm the flat plane rather than opening a window into depth. A strong work keeps its surface taut and knit together, so that every mark belongs to one plane; a weak one breaks into disconnected layers or holes in the surface that serve no purpose.",
+   "key_concepts": [
+    "The modern picture affirms its flat surface",
+    "Every mark belongs to one continuous plane",
+    "Illusionistic depth is not a fault, but it must not break the integrity of the surface"
+   ],
+   "diagnostic_questions": [
+    "Is the surface taut and knit together as one plane?",
+    "Do marks and shapes belong to the same surface, or do they split into unrelated layers?",
+    "Where depth appears, does it serve the surface or break it?"
+   ],
+   "indicators": {
+    "strong_surface": [
+     "The surface reads as one taut, continuous plane",
+     "Figure and ground interlock rather than separate"
+    ],
+    "weak_surface": [
+     "The surface breaks into disconnected layers",
+     "Holes or gaps in the field serve no purpose"
+    ]
+   },
+   "feedback_directions": {
+    "strengthen": ["Interlock figure and ground across the plane"],
+    "refine": ["Close gaps that break the surface without purpose"]
+   },
+   "common_misreadings": [
+    "Penalising any appearance of depth",
+    "Confusing texture with surface integrity"
+   ]
+  },
+  {
+   "concept_id": "edge_and_extension",
+   "label": "Edge and Extension",
+   "definition": "Krauss distinguishes two ways a grid relates to its frame. Read centrifugally, the work is a fragment of a field that extends infinitely beyond the edge. Read centripetally, the structure turns inward and is organised by the boundaries of the picture. Neither mode is better; the critic judges whether the work's relation to its edges is coherent and decisive.",
+   "key_concepts": [
+    "Centrifugal: the work as a fragment of an infinite field",
+    "Centripetal: the structure organised by and within the frame",
+    "Strength lies in a decisive, coherent relation to the edge, in either mode"
+   ],
+   "diagnostic_questions": [
+    "Does the field read as continuing beyond the frame, or as organised within it?",
+    "Is the relation to the edges decisive and coherent?",
+    "Do the edges feel arbitrary or accidental?"
+   ],
+   "indicators": {
+    "strong_edge": [
+     "The work's relation to its edges is decisive in either mode",
+     "Margins, borders or bleed are handled as part of the structure"
+    ],
+    "weak_edge": [
+     "Edges feel accidental or cut without purpose",
+     "The work wavers between modes without conviction"
+    ]
+   },
+   "feedback_directions": {
+    "strengthen": ["Commit to either extension beyond the frame or organisation within it"],
+    "refine": ["Resolve edges that feel accidental"]
+   },
+   "common_misreadings": [
+    "Assuming a margin is always better than bleed, or the reverse"
+   ]
+  }
+ ],
+ "anti_goals": [
+  "Must not treat the absence of a focal point or of a hierarchy of parts as a compositional failure",
+  "Must not penalise a composed, focal picture; judge it by whether its whole field is alive and its order clear",
+  "Must not equate density, busyness or the number of elements with a strong all-over field",
+  "Must not reward rigid regularity or repetition for its own sake",
+  "Must not judge colour as such; judge only how colour contributes to the field and its order",
+  "Must not judge the quality of individual marks as such; that belongs to critics of touch and surface"
+ ],
+ "tensions": [
+  {
+   "label": "Order and incident",
+   "description": "Krauss's grid stresses order and silence; Greenberg's all-over picture stresses the pulse of incident across the field. The critic weighs both: an ordered field that generates incident is the ideal, and monotony and chaos are the twin failures."
+  },
+  {
+   "label": "A modern lens beside classical ones",
+   "description": "Classical theories of composition (Arnheim, Dow, Klee) value focal hierarchy. This card supplies the modernist standard for pictures built as fields and systems, so that such works are judged on their own terms rather than as failed easel pictures."
+  },
+  {
+   "label": "The grid and generative art",
+   "description": "Generative systems are rule-based by nature, so the grid and the system are native to them. The critic must still distinguish a system that generates a living field from one that merely tiles the surface."
+  }
+ ],
+ "citations": [
+  {
+   "claim": "The grid declares the modernity and autonomy of art",
+   "quote_or_paraphrase": "Paraphrase: the grid announces modern art's will to silence and its turn away from nature, narrative and speech; it is flat, geometric and ordered.",
+   "location": "Krauss, Grids, October 9 (1979)"
+  },
+  {
+   "claim": "Centrifugal and centripetal readings of the grid",
+   "quote_or_paraphrase": "Paraphrase: a grid can be read as a fragment cut from an infinitely larger fabric, or as a structure organised inward by the boundaries of the work.",
+   "location": "Krauss, Grids"
+  },
+  {
+   "claim": "The all-over picture",
+   "quote_or_paraphrase": "Paraphrase: the decentralised, polyphonic, all-over picture knits the surface from edge to edge with elements of equal emphasis, and risks becoming decoration.",
+   "location": "Greenberg, The Crisis of the Easel Picture (1948)"
+  }
+ ],
+ "confidence_notes": [
+  "DRAFT for review by Kevin McCoy. Citations are paraphrases with locations; quotations should be checked against the texts before adoption.",
+  "Added to the Form panel in protocol v1.3, after the v1.2 results showed that the classical Form critics mark down all-over and grid-based compositions. Disclosed as a post-results change.",
+  "This card judges the structure of the field only. It leaves colour and the quality of individual marks to other critics."
+ ]
+}

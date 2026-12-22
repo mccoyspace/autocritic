@@ -16,6 +16,9 @@ Each JSON file in this directory encodes one art theorist's evaluative framework
 | `ruskin.json` | John Ruskin | *The Elements of Drawing* (1857) | 5 core concepts |
 | `wolfflin.json` | Heinrich Wölfflin | *Principles of Art History* (1915) | 5 criteria |
 | `worringer.json` | Wilhelm Worringer | *Abstraction and Empathy* (1908) | 2 impulses + 3 dimensions |
+| `itten.json` | Johannes Itten | *The Art of Color* (1961) | 6 core concepts |
+| `focillon.json` | Henri Focillon | *The Life of Forms in Art* (1934), with "In Praise of Hands" | 5 core concepts |
+| `krauss.json` | Rosalind Krauss, with Clement Greenberg | "Grids" (1979), with "The Crisis of the Easel Picture" (1948) | 5 core concepts |
 
 ## Card structure
 

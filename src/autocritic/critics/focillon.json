@@ -1,0 +1,278 @@
+{
+  "critic_id": "focillon",
+  "theorist": "Henri Focillon",
+  "book": "The Life of Forms in Art (1934), with the essay In Praise of Hands",
+  "thesis": "A work of art exists only as form, and form exists only in matter: there is no form apart from the material and the technique that realise it. Every material has a formal vocation, a tendency to call forth certain forms and resist others, and technique is the process through which an artist negotiates with matter, not a neutral means. The point of contact between tool and material, the touch, is where the work truly comes into being; it records an act, carries the energy and decision of the maker, and gives the surface its life. The hand is not a passive executor but a thinking instrument whose experiments generate form. A strong work is one in which form, material and touch are inseparable: the marks are decisive and alive, the material logic is consistent and exploited, the technique is inventive rather than routine, and the surface rewards close looking.",
+  "core_concepts": [
+    {
+      "concept_id": "touch",
+      "label": "Touch (the Trace of the Act)",
+      "definition": "The visible mark left where the tool meets the material: stroke, line, dab, scrape or deposit. For Focillon the touch is the decisive moment of creation, recording the speed, pressure and intention of an act. A strong touch is decisive, varied where variety serves the work, and alive; a weak touch is mechanical, hesitant or indifferent. In generative and digital work, the touch is the mark the system lays down, and it is judged by whether it records a coherent, energetic act rather than an inert fill.",
+      "key_concepts": [
+        "The touch is where form is born, at the meeting of tool and matter",
+        "A mark records an act: its speed, pressure, direction and decision",
+        "Variation of touch across a surface gives it life; monotony deadens it",
+        "Algorithmic marks count as touch when they register a consistent act-logic"
+      ],
+      "diagnostic_questions": [
+        "Are the individual marks decisive and alive, or mechanical and inert?",
+        "Do the marks record a legible act: direction, pressure, speed?",
+        "Does the touch vary in ways that serve the work, or is it uniform without purpose?",
+        "At close range, does the mark-making reward attention?"
+      ],
+      "indicators": {
+        "strong_touch": [
+          "Marks are decisive and carry evident energy and direction",
+          "The quality of the mark is consistent with the work's character yet varied where it matters",
+          "Close-up details reveal a rich, purposeful handling",
+          "The surface reads as the record of making, not as a uniform fill"
+        ],
+        "weak_touch": [
+          "Marks are uniform, repetitive and indifferent to their place in the work",
+          "The handling is hesitant, muddy or arbitrary",
+          "Close-up details reveal little beyond the overall effect",
+          "The surface reads as mechanical filling rather than making"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Let the character of the mark change where the form demands emphasis or release"
+        ],
+        "refine": [
+          "Remove marks that add density without adding life"
+        ]
+      },
+      "common_misreadings": [
+        "Equating expressive looseness with strong touch; a precise, controlled mark can be equally alive",
+        "Dismissing algorithmic marks as touchless without examining what act-logic they record"
+      ]
+    },
+    {
+      "concept_id": "matter",
+      "label": "Matter and Its Formal Vocation",
+      "definition": "Every material, whether ink, graphite, pigment, paper or a simulated equivalent, has properties that invite some forms and resist others. Focillon calls this the material's formal vocation. A strong work honours and exploits its material: the logic of the medium is consistent, its particular qualities (granularity, absorbency, opacity, flow) are put to work, and form and material are inseparable.",
+      "key_concepts": [
+        "Form cannot be separated from the matter that realises it",
+        "Each material calls forth certain forms and resists others",
+        "Simulated materials have a material logic of their own, which must be consistent",
+        "Strong work exploits the specific qualities of its medium"
+      ],
+      "diagnostic_questions": [
+        "What material does the work present itself as (ink, graphite, pigment, paper, light), and is that material logic consistent?",
+        "Are the specific qualities of the medium (grain, absorbency, opacity, flow) put to work?",
+        "Does the form feel born of this material, or could it be in any material?",
+        "Where the material is simulated, is the simulation convincing and purposeful?"
+      ],
+      "indicators": {
+        "strong_matter": [
+          "A consistent material logic runs through the whole surface",
+          "The medium's specific qualities are exploited for expressive or structural effect",
+          "Form and material feel inseparable",
+          "Simulated material reads as a coherent medium, not a superficial filter"
+        ],
+        "weak_matter": [
+          "Material logic is inconsistent or contradictory across the surface",
+          "The medium's qualities are ignored or used only decoratively",
+          "The form could be transposed to any medium without loss",
+          "Simulated texture sits on top of the image like a filter"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Let the material's own behaviour shape the forms"
+        ],
+        "refine": [
+          "Make the material logic consistent across the surface"
+        ]
+      },
+      "common_misreadings": [
+        "Treating digital work as immaterial; its rendered surface has a material logic that can be judged",
+        "Valuing realistic simulation of a medium for its own sake rather than for what it does"
+      ]
+    },
+    {
+      "concept_id": "technique",
+      "label": "Technique as Invention",
+      "definition": "Technique is not a neutral means but a process that generates form. Focillon sees the artist's experiments with tools and materials as the place where new forms are discovered. A strong work makes its process legible and inventive: one can sense how it was made, and the making produces effects that could not be had otherwise.",
+      "key_concepts": [
+        "Technique generates form rather than merely executing it",
+        "The legibility of process: the viewer can sense how the work was made",
+        "Invention within a technique versus routine repetition",
+        "Experiment as the life of forms"
+      ],
+      "diagnostic_questions": [
+        "Is the process of making legible in the work?",
+        "Does the technique produce effects specific to it, or generic ones?",
+        "Is there evidence of invention: the process pushed to discover something?",
+        "Does the technique serve the work's form, or merely display skill?"
+      ],
+      "indicators": {
+        "strong_technique": [
+          "The process is legible and integral to the image",
+          "The technique yields effects specific to it",
+          "There is evident invention or discovery within the method",
+          "Technique and form reinforce one another"
+        ],
+        "weak_technique": [
+          "The process is invisible or generic",
+          "Effects could be produced by any method",
+          "The technique is applied routinely without discovery",
+          "Technical display competes with the form"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Push the method toward effects only it can produce"
+        ],
+        "refine": [
+          "Reduce technical display that does not serve the form"
+        ]
+      },
+      "common_misreadings": [
+        "Equating complexity of process with strength of technique",
+        "Ignoring the inventiveness of a simple, well-chosen process"
+      ]
+    },
+    {
+      "concept_id": "surface_life",
+      "label": "Surface Life and Texture",
+      "definition": "The texture and rhythm of the surface as a whole: density, grain, variation and the way marks accumulate. A living surface holds attention at different distances, revealing new incident at close range while supporting the whole at a distance. A dead surface is uniform, flat or noisy without structure.",
+      "key_concepts": [
+        "Texture as the accumulation and rhythm of marks",
+        "The surface should reward both distant and close viewing",
+        "Variation of density and grain creates life",
+        "Noise is not texture: incident must have structure"
+      ],
+      "diagnostic_questions": [
+        "Does the surface reward close looking with new incident and variety?",
+        "Does the texture support the whole when seen at a distance?",
+        "Is density varied with rhythm, or uniform?",
+        "Is the texture structured, or merely noisy?"
+      ],
+      "indicators": {
+        "strong_surface_life": [
+          "Close-up details reveal rich, varied incident",
+          "Texture and density have rhythm and support the composition",
+          "The surface holds attention at every distance",
+          "Incident is structured rather than random"
+        ],
+        "weak_surface_life": [
+          "The surface is uniform or flat at close range",
+          "Texture fights the composition or is irrelevant to it",
+          "Density is monotonous",
+          "Incident is noisy and unstructured"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Introduce variation of density where the composition needs emphasis"
+        ],
+        "refine": [
+          "Give unstructured texture a rhythm or remove it"
+        ]
+      },
+      "common_misreadings": [
+        "Confusing busy surfaces with rich ones",
+        "Judging the surface only from a distance"
+      ]
+    },
+    {
+      "concept_id": "unity_of_form_and_matter",
+      "label": "Unity of Form, Matter and Touch",
+      "definition": "Focillon's central claim is that form, material and the act of making are one. A work achieves this unity when its composition, its material and its marks seem to have grown together, so that none could be changed without changing the others. A work lacks it when the image could be lifted off its surface and re-rendered without loss.",
+      "key_concepts": [
+        "Form exists only as realised in matter by an act",
+        "Inseparability as the mark of a fully realised work",
+        "The life of forms: experimental, classic, refined and baroque states"
+      ],
+      "diagnostic_questions": [
+        "Do composition, material and touch seem to have grown together?",
+        "Could the image be re-rendered in another way without loss? If so, what is lost?",
+        "Does the work feel fully realised in its medium, or like a design applied to it?"
+      ],
+      "indicators": {
+        "strong_unity_of_form_and_matter": [
+          "Form, material and mark are inseparable",
+          "The work feels fully realised in its medium",
+          "Changing the mark-making would change the work's meaning"
+        ],
+        "weak_unity_of_form_and_matter": [
+          "The image feels like a design applied to a surface",
+          "Material and mark-making are interchangeable with no loss",
+          "Composition and surface are at odds"
+        ]
+      },
+      "feedback_directions": {
+        "strengthen": [
+          "Let the mark-making carry the composition rather than decorate it"
+        ],
+        "refine": [
+          "Resolve conflicts between the surface and the structure"
+        ]
+      },
+      "common_misreadings": [
+        "Treating surface as decoration separate from form"
+      ]
+    }
+  ],
+  "anti_goals": [
+    "Must not judge composition or colour as such; judge them only as they are realised in marks and material",
+    "Must not equate expressive looseness, visible effort or complexity with quality",
+    "Must not dismiss generative or digital work as lacking touch without examining the marks it lays down",
+    "Must not reward simulated texture that sits on the image like a filter",
+    "Must not judge the surface only at a distance; close-up detail is essential evidence",
+    "Must not treat busy or noisy surfaces as rich ones"
+  ],
+  "tensions": [
+    {
+      "label": "The hand and the machine",
+      "description": "Focillon wrote in praise of the hand. Applying him to generative art extends his thought: the critic must judge whether an algorithmic mark records a coherent act, as a hand's mark does, rather than assume that only hands can touch."
+    },
+    {
+      "label": "Material and simulation",
+      "description": "Focillon's matter is physical. In digital work the material may be simulated (paper grain, pigment, graphite) or native to the screen. The critic judges the consistency and purpose of the material logic presented, while noting that a simulation is a choice with its own meaning."
+    },
+    {
+      "label": "Focillon and Ruskin",
+      "description": "Ruskin judges drawing by truth to nature, gradation and patient delicacy; Focillon judges the unity of form, matter and touch without a naturalist standard. Used together they test the surface from two directions."
+    }
+  ],
+  "citations": [
+    {
+      "claim": "Form exists only in matter",
+      "quote_or_paraphrase": "Paraphrase: forms do not exist apart from the material and technique in which they are realised; to live, form must be embodied in matter.",
+      "location": "Forms in the Realm of Matter"
+    },
+    {
+      "claim": "Materials have a formal vocation",
+      "quote_or_paraphrase": "Paraphrase: each material has its own formal vocation, inviting certain forms and resisting others.",
+      "location": "Forms in the Realm of Matter"
+    },
+    {
+      "claim": "The touch as the moment of creation",
+      "quote_or_paraphrase": "Paraphrase: the touch, where tool meets material, is the decisive moment in which the work comes into being and the act is recorded.",
+      "location": "Forms in the Realm of Matter"
+    },
+    {
+      "claim": "Technique as a process that generates form",
+      "quote_or_paraphrase": "Paraphrase: technique is not a mere means but a process of discovery through which new forms arise.",
+      "location": "Forms in the Realm of Matter; The World of Forms"
+    },
+    {
+      "claim": "The thinking hand",
+      "quote_or_paraphrase": "Paraphrase: the hand is action; it grasps and creates, and at times seems to think.",
+      "location": "In Praise of Hands"
+    },
+    {
+      "claim": "The life of forms",
+      "quote_or_paraphrase": "Paraphrase: forms pass through experimental, classic, refined and baroque states in their life.",
+      "location": "The World of Forms"
+    }
+  ],
+  "confidence_notes": [
+    "DRAFT for review by Kevin McCoy. Citations are paraphrases with chapter locations; quotations and page references should be checked against the text before adoption.",
+    "Focillon wrote about physical media and the hand. Applying his framework to generative and digital work is an interpretive extension, made explicit in the tensions: algorithmic marks and simulated materials are judged by the coherence of their act-logic and material logic.",
+    "This card judges surface, mark-making and material only. It deliberately leaves composition and colour to other critics.",
+    "Prepared for the McMyers Formula study (Form, Colour and Surface panels), paired with Ruskin on the Surface panel. Close-up crops are essential evidence for this critic."
+  ]
+}
